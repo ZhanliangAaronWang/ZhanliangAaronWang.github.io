@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "source": "Google Scholar",
-  "citations": 132,
+  "citations": 137,
   "h_index": 5,
-  "i10_index": 3,
+  "i10_index": 4,
   "papers": {
-    "multishapashapleybasedframeworkforexplainingcrossmodalinteractionsinmu": 9,
+    "multishapashapleybasedframeworkforexplainingcrossmodalinteractionsinmu": 10,
     "syntheticimageoversamplingforrareclassrepresentationlearningindeepfaci": 0,
     "facekitatoolkitforinterpretablefacialphenotypingsyntheticimagegenerati": 0,
     "beyondposthoctemperaturescalingbileveloptimizationforllmcalibration": 2,
     "asemanticsamplingframeworkforevaluatingcalibrationinopenendedquestiona": 2,
     "multimodalintegratedknowledgetransfertolargelanguagemodelsthroughprefe": 8,
     "beyondlogitadjustmentaresidualdecompositionframeworkforlongtailedreran": 2,
-    "autonomousagentorchestrateddigitaltwinsaadtleveragingtheopenclawframew": 4,
-    "gestaltmmlenhancingraregeneticdiseasediagnosisthroughmultimodalmachine": 25,
+    "autonomousagentorchestrateddigitaltwinsaadtleveragingtheopenclawframew": 5,
+    "gestaltmmlenhancingraregeneticdiseasediagnosisthroughmultimodalmachine": 26,
     "phenogpt2amultimodalfinetunedlargelanguagemodelsforphenotypeextraction": 3,
     "fairccaforfairrepresentationlearninganadnistudy": 1,
-    "restoringcalibrationforalignedlargelanguagemodelsacalibrationawarefine": 52,
+    "restoringcalibrationforalignedlargelanguagemodelsacalibrationawarefine": 54,
     "integratingchainofthoughtandretrievalaugmentedgenerationenhancesraredi": 24
   }
 }
