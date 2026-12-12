@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "source": "Google Scholar",
-  "citations": 137,
+  "citations": 139,
   "h_index": 5,
   "i10_index": 4,
   "papers": {
@@ -10,13 +10,13 @@
     "facekitatoolkitforinterpretablefacialphenotypingsyntheticimagegenerati": 0,
     "beyondposthoctemperaturescalingbileveloptimizationforllmcalibration": 2,
     "asemanticsamplingframeworkforevaluatingcalibrationinopenendedquestiona": 2,
-    "multimodalintegratedknowledgetransfertolargelanguagemodelsthroughprefe": 8,
+    "multimodalintegratedknowledgetransfertolargelanguagemodelsthroughprefe": 9,
     "beyondlogitadjustmentaresidualdecompositionframeworkforlongtailedreran": 2,
     "autonomousagentorchestrateddigitaltwinsaadtleveragingtheopenclawframew": 5,
     "gestaltmmlenhancingraregeneticdiseasediagnosisthroughmultimodalmachine": 26,
     "phenogpt2amultimodalfinetunedlargelanguagemodelsforphenotypeextraction": 3,
     "fairccaforfairrepresentationlearninganadnistudy": 1,
     "restoringcalibrationforalignedlargelanguagemodelsacalibrationawarefine": 54,
-    "integratingchainofthoughtandretrievalaugmentedgenerationenhancesraredi": 24
+    "integratingchainofthoughtandretrievalaugmentedgenerationenhancesraredi": 25
   }
 }
