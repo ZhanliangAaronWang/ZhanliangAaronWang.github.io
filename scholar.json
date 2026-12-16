@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "source": "Google Scholar",
-  "citations": 139,
+  "citations": 141,
   "h_index": 5,
   "i10_index": 4,
   "papers": {
@@ -15,8 +15,8 @@
     "autonomousagentorchestrateddigitaltwinsaadtleveragingtheopenclawframew": 5,
     "gestaltmmlenhancingraregeneticdiseasediagnosisthroughmultimodalmachine": 26,
     "phenogpt2amultimodalfinetunedlargelanguagemodelsforphenotypeextraction": 3,
-    "fairccaforfairrepresentationlearninganadnistudy": 1,
-    "restoringcalibrationforalignedlargelanguagemodelsacalibrationawarefine": 54,
+    "fairccaforfairrepresentationlearninganadnistudy": 2,
+    "restoringcalibrationforalignedlargelanguagemodelsacalibrationawarefine": 55,
     "integratingchainofthoughtandretrievalaugmentedgenerationenhancesraredi": 25
   }
 }
